@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Library System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">MyLibrary</div>
+    
+    <!-- Toggle for Mobile -->
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Catalogue</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="#">Languages</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to the Future of Libraries</h1>
+    <p>Find your favorite books with ease and enjoy a seamless experience.</p>
+    <input type="text" placeholder="Search for books..." />
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="feature-card">
+      <h3>Fast Search</h3>
+      <p>Quickly find books by title, author, or category.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Member Dashboard</h3>
+      <p>Manage your loans, favorites, and reading history.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Multi-language Support</h3>
+      <p>Switch between Kinyarwanda and English easily.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyLibrary. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript for Mobile Menu -->
+  <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
